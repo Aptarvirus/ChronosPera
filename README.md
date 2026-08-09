@@ -130,3 +130,4 @@ Rather than focusing on financial transactions, Time Wallet encourages people to
 Co-Founder
 
 **Thedra Jayadewa**
+### From Sri Lanka
