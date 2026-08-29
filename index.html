@@ -964,43 +964,43 @@
     });
   }
 
-  // ================= CHATBOT =================
-  // Lightweight, fully local FAQ assistant — no external API calls.
-  const chatToggle = document.getElementById('cp-chat-toggle');
-  const chatPanel = document.getElementById('cp-chat-panel');
-  const chatClose = document.getElementById('cp-chat-close');
-  const chatBody = document.getElementById('cp-chat-body');
-  const chatInput = document.getElementById('cp-chat-input');
-  const chatSend = document.getElementById('cp-chat-send');
+//   // ================= CHATBOT =================
+//   // Lightweight, fully local FAQ assistant — no external API calls.
+//   const chatToggle = document.getElementById('cp-chat-toggle');
+//   const chatPanel = document.getElementById('cp-chat-panel');
+//   const chatClose = document.getElementById('cp-chat-close');
+//   const chatBody = document.getElementById('cp-chat-body');
+//   const chatInput = document.getElementById('cp-chat-input');
+//   const chatSend = document.getElementById('cp-chat-send');
 
-  chatToggle.addEventListener('click', () => {
-    const isOpen = chatPanel.classList.toggle('open');
-    chatToggle.setAttribute('aria-expanded', String(isOpen));
-    if(isOpen) chatInput.focus();
-  });
-  chatClose.addEventListener('click', () => {
-    chatPanel.classList.remove('open');
-    chatToggle.setAttribute('aria-expanded', 'false');
-  });
+//   chatToggle.addEventListener('click', () => {
+//     const isOpen = chatPanel.classList.toggle('open');
+//     chatToggle.setAttribute('aria-expanded', String(isOpen));
+//     if(isOpen) chatInput.focus();
+//   });
+//   chatClose.addEventListener('click', () => {
+//     chatPanel.classList.remove('open');
+//     chatToggle.setAttribute('aria-expanded', 'false');
+//   });
 
-  const FAQ = [
-    {
-      keys: ['solution','service','offer','do you','what do you do','software','ai','data','cloud','devops','security','cyber','digital experience','design'],
-      reply: "We work across five areas: Software Development, AI & Data Engineering, Cloud & DevOps, Cybersecurity, and Digital Experience. Want more detail on any one of them?"
-    },
-    {
-      keys: ['industry','industries','sector','healthcare','finance','fintech','retail','startup','enterprise'],
-      reply: "Our work is industry-agnostic — we've built for Finance & FinTech, Healthcare, Retail & Commerce, and both startups and larger enterprises."
-    },
-    {
-      keys: ['time wallet','wallet','product','flagship'],
-      reply: "Time Wallet is our flagship product — a new way to hold, track and make the most of your time. It's still in development, no release date yet. Leave your details in the contact fo[...]"
-    },
-    {
-      keys: ['team','who are you','founder','people','staff','employee'],
-      reply: "We're a small, distributed team of five — founders, engineers and specialists across India, Sri Lanka and Pakistan. You can see everyone in the About section above."
-    },
-[...]
+//   const FAQ = [
+//     {
+//       keys: ['solution','service','offer','do you','what do you do','software','ai','data','cloud','devops','security','cyber','digital experience','design'],
+//       reply: "We work across five areas: Software Development, AI & Data Engineering, Cloud & DevOps, Cybersecurity, and Digital Experience. Want more detail on any one of them?"
+//     },
+//     {
+//       keys: ['industry','industries','sector','healthcare','finance','fintech','retail','startup','enterprise'],
+//       reply: "Our work is industry-agnostic — we've built for Finance & FinTech, Healthcare, Retail & Commerce, and both startups and larger enterprises."
+//     },
+//     {
+//       keys: ['time wallet','wallet','product','flagship'],
+//       reply: "Time Wallet is our flagship product — a new way to hold, track and make the most of your time. It's still in development, no release date yet. Leave your details in the contact fo[...]"
+//     },
+//     {
+//       keys: ['team','who are you','founder','people','staff','employee'],
+//       reply: "We're a small, distributed team of five — founders, engineers and specialists across India, Sri Lanka and Pakistan. You can see everyone in the About section above."
+//     },
+// [...]
 </script>
 </body>
 </html>
